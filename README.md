@@ -31,7 +31,7 @@ Constellation hub for Zion Tech Group GitHub Pages sites. Canonical site list li
 | Edge AI Platform | Zion-support/zion-edge-ai-platform | https://edge-ai.ziontechgroup.com |
 | AI Workflow Automator | Zion-support/zion-ai-workflow-automator | https://ziontechgroup.com/zion-ai-workflow-automator/ |
 
-## Latest batch — Batch 101: Logistics & Supply Chain AI (2026-10-07)
+## Historical batch note — Batch 101: Logistics & Supply Chain AI (2026-10-07)
 See [INTERLINKS-batch101.md](INTERLINKS-batch101.md) — Freight Quote Optimizer · Route & Load Planner AI · Warehouse Pick Optimizer · Customs Docs Autopilot. Cross-linked to Batch 100 quoting/dispatch apps.
 Batches 102 (Growth & CRO AI), 103–105 and 106 (HR & People Ops AI) were shipped by parallel lanes on 2026-10-07 — see the [org repo list](https://github.com/orgs/Zion-support/repositories) sorted by recent.
 
@@ -46,7 +46,7 @@ Batches 102 (Growth & CRO AI), 103–105 and 106 (HR & People Ops AI) were shipp
 Interlinks: [74](INTERLINKS-batch74.md) · [75](INTERLINKS-batch75.md) · [82](INTERLINKS-batch82.md) · [83](INTERLINKS-batch83.md) · [84](INTERLINKS-batch84.md) · [85](INTERLINKS-batch85.md) · [86](INTERLINKS-batch86.md) · [87](INTERLINKS-batch87.md) · [88](INTERLINKS-batch88.md) · [89](INTERLINKS-batch89.md) · [90](INTERLINKS-batch90.md) · [91](INTERLINKS-batch91.md) · [93](INTERLINKS-batch93.md) · [96](INTERLINKS-batch96.md)
 
 ## Free AI Discovery
-100% free, online, always available → https://ziontechgroup.com/discovery/ · Results instantly emailed to the client and commercial@ziontechgroup.com · Landing page: [discovery.html](discovery.html)
+Explore [Free Discovery](https://ziontechgroup.com/discovery/) and the [current navigation guide](discovery-navigation-guide.html). Recommendations appear in the browser. Submission requests an email copy for the participant and commercial@ziontechgroup.com; provider acceptance does not prove receipt in either inbox. Discovery is online and free; availability depends on hosting and email services.
 
 ## Field playbooks
 ~70 `zion-field-*` repos (countries, cities, industries) — see `network.json` `field` section and the [org repo list](https://github.com/orgs/Zion-support/repositories).
@@ -55,3 +55,7 @@ Interlinks: [74](INTERLINKS-batch74.md) · [75](INTERLINKS-batch75.md) · [82](I
 - Hub canonical URL: https://ziontechgroup.com/zion-network/ (org user-page CNAME = ziontechgroup.com; github.io 301s there). Repo CNAME file removed and Pages custom domain cleared because network.ziontechgroup.com had ACME bad_authz (HTTP 000). Re-add only after domain owner fixes DNS/CAA.
 
 Main site: https://ziontechgroup.com · Contact: kleber@ziontechgroup.com
+
+## Registry navigation checks
+
+Before release, run `node scripts/check-catalog-integrity.cjs`, `node --check registry-explorer.js`, and `node scripts/test-registry-search-navigation.cjs`. Catalog integrity CI runs all three checks. The explorer preserves declared HTTPS app URLs and rejects executable, insecure or credential-bearing URLs. Modified clicks retain the browser’s normal behavior; typed and shared searches are capped at 200 characters. Registration and related-tool suggestions do not establish deployment, functionality or integration compatibility.
